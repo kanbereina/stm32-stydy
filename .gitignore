@@ -88,3 +88,6 @@ dkms.conf
 
 # Clion
 .idea/
+
+/.mxproject
+/build/
